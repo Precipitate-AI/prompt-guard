@@ -1,0 +1,43 @@
+{
+  "name": "prompt-guard",
+  "version": "0.1.0",
+  "description": "Offline, dependency-free heuristic detector for prompt-injection and jailbreak attempts in untrusted text.",
+  "license": "MIT",
+  "author": "Bob Chugani <bobby.chugani@gmail.com>",
+  "repository": "github:Precipitate-AI/prompt-guard",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "prompt-injection",
+    "jailbreak",
+    "llm-security",
+    "prompt-guard",
+    "sanitize",
+    "ai-safety"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.0"
+  }
+}

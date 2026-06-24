@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+coverage/
+
+# non-npm lockfiles (this project standardizes on npm)
+pnpm-lock.yaml
+yarn.lock
+
+# editor / OS noise
+.DS_Store
+*.log
+.vscode/
+.idea/
