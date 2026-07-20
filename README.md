@@ -143,6 +143,12 @@ from, or representative of any production system**, and uses no credentials,
 keys, or external services. Use at your own risk and validate against your own
 threat model before relying on it.
 
+## Who built this
+
+Built and maintained by [Precipitate](https://precipitate.ai), an applied-AI studio that
+builds and then operates autonomous systems for operations-heavy small businesses.
+More engineering work at [bobchugani.vercel.app](https://bobchugani.vercel.app).
+
 ## License
 
 MIT
