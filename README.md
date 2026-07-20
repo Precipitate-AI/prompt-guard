@@ -147,7 +147,6 @@ threat model before relying on it.
 
 Built and maintained by [Precipitate](https://precipitate.ai), an applied-AI studio that
 builds and then operates autonomous systems for operations-heavy small businesses.
-More engineering work at [bobchugani.vercel.app](https://bobchugani.vercel.app).
 
 ## License
 
