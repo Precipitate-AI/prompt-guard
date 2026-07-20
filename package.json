@@ -1,10 +1,11 @@
 {
-  "name": "prompt-guard",
+  "name": "@precipitate/prompt-guard",
   "version": "0.1.0",
   "description": "Offline, dependency-free heuristic detector for prompt-injection and jailbreak attempts in untrusted text.",
   "license": "MIT",
-  "author": "Bob Chugani <bobby.chugani@gmail.com>",
+  "author": "Bob Chugani <inquiries@precipitate.ai>",
   "repository": "github:Precipitate-AI/prompt-guard",
+  "homepage": "https://precipitate.ai",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -39,5 +40,8 @@
     "@types/node": "^22.10.0",
     "typescript": "^5.9.3",
     "vitest": "^2.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
